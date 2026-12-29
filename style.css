@@ -1,0 +1,22 @@
+
+body {
+    background-color: #141414;
+    color: white;
+    font-family: monospace;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+canvas {
+    width: 960px;
+    max-width: 100%;
+    height: auto;
+    background-color: #567d46;
+    image-rendering: pixelated;
+    border: 4px solid #333333;
+}
+
+p {
+    color: #aaaaaa;
+}
