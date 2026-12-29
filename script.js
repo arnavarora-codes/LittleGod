@@ -1,9 +1,8 @@
-let count = 0;
+const canvas = document.getElementById("game");
+const ctx = canvas.getContext("2d");
 
-const button = document.getElementById("add");
-const display = document.getElementById("counter");
+let x = 150;
+let y = 80;
 
-button.addEventListener("click", function () {
-    count = count + 1;
-    display.textContent = count;
-});
+ctx.fillStyle = "red";
+ctx.fillRect(x, y, 16, 16);
